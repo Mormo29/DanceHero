@@ -16,7 +16,7 @@ public class ButtonsManager : MonoBehaviour
     public void ShowSongButton()
     {
         StopAllCoroutines();
-        StartCoroutine(AnimateButtons(hideAnimationName));
+        StartCoroutine(AnimateButtons(showAnimationName));
     }
     public void HideSongButtons()
     {

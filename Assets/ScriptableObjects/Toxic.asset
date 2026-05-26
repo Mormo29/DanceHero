@@ -14,3 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SoundData
   animationName: Bellydancing
   songName: Toxic
+  noteChart: {fileID: 4900000, guid: c018f68c1a88e274c9f969e48aef5444, type: 3}
+  speed: 300
